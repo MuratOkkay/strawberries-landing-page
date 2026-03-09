@@ -15,8 +15,6 @@ Kırmızı tonların hakim olduğu tasarım, kullanıcı dikkatini doğrudan ür
 
 ### 🌐 Özellikler
 
-#### ✨ UI Detayları
-
 #### 🎨 Arayüz Özellikleri
 
 -Modern Landing Page tasarımı
@@ -30,6 +28,8 @@ Kırmızı tonların hakim olduğu tasarım, kullanıcı dikkatini doğrudan ür
 -Responsive tasarım
 
 -Minimal UI yaklaşımı
+
+#### ✨ UI Detayları
 
 - Gradient arka plan
 
