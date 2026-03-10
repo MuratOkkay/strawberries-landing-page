@@ -62,7 +62,6 @@ Bu proje ile modern landing page tasarımı ve görsel hiyerarşi üzerine çal�
 
 - React 19
 - Tailwind CSS 4
-- Vite
 - React Icons
 - AOS (Animate On Scroll)
 - Vite
